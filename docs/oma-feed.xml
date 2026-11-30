@@ -5,7 +5,49 @@
     <link>https://openmusic.academy</link>
     <description>RSS Feed generiert aus AMB Metadaten</description>
     <language>de</language>
-    <lastBuildDate>Mon, 23 Nov 2026 15:46:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:42:05 GMT</lastBuildDate>
+    <item>
+      <title>Werke zur Analyse für den Präsenzunterricht</title>
+      <link>https://openmusic.academy/docs/qgXM898QYGfQ81FVXQpNGX</link>
+      <guid>qgXM898QYGfQ81FVXQpNGX</guid>
+      <description>Werke zur Analyse zum Thema Klassik für das Proseminar Form und Formenlehre von Prof. Dr. Ulrich Kaiser. </description>
+      <pubDate>Wed, 25 Nov 2026 22:13:15 GMT</pubDate>
+      <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
+      <itunes:keywords>ukpsform</itunes:keywords>
+      <itunes:author>Ulrich Kaiser</itunes:author>
+      <sdx:subject>420</sdx:subject>
+      <sdx:licenseName>CC BY-SA</sdx:licenseName>
+      <sdx:licenseVersion>4.0</sdx:licenseVersion>
+      <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
+    </item>
+    <item>
+      <title>Tonhöhe Tool</title>
+      <link>https://openmusic.academy/docs/Aeq8zYj1cX7cMod66gem3m</link>
+      <guid>Aeq8zYj1cX7cMod66gem3m</guid>
+      <description>Ein Tool um Notenlesen, Klaviaturlesen, Intervalle lesen und hören zu üben.</description>
+      <pubDate>Wed, 25 Nov 2026 09:45:19 GMT</pubDate>
+      <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
+      <itunes:keywords>Tonhöhe, Notenlesen, Klaviatur, Intervalle, hören, Gehörbildung, Musiktheorie, HTML-Plugin</itunes:keywords>
+      <itunes:author>Raphael Mayrhofer</itunes:author>
+      <sdx:subject>420</sdx:subject>
+      <sdx:licenseName>CC BY-SA</sdx:licenseName>
+      <sdx:licenseVersion>4.0</sdx:licenseVersion>
+      <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
+    </item>
+    <item>
+      <title>Interaktiver Quintenzirkel / Quintenturm</title>
+      <link>https://openmusic.academy/docs/8muswaSr37EhKzZYp1vSVZ</link>
+      <guid>8muswaSr37EhKzZYp1vSVZ</guid>
+      <description>Ein Tool für einen hörbaren und damit leichter verständlichen Quintenzirkel bzw. Quintenturm</description>
+      <pubDate>Tue, 24 Nov 2026 09:39:06 GMT</pubDate>
+      <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
+      <itunes:keywords>Quintenzirkel, Akkordfolge, Harmonik, Harmonien, Akkord, Begleitung, Chorprogression, Quintenturm, HTML-Plugin</itunes:keywords>
+      <itunes:author>Raphael Mayrhofer</itunes:author>
+      <sdx:subject>420</sdx:subject>
+      <sdx:licenseName>CC BY-SA</sdx:licenseName>
+      <sdx:licenseVersion>4.0</sdx:licenseVersion>
+      <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
+    </item>
     <item>
       <title>Kontrapunktisches Denken und Hören üben</title>
       <link>https://openmusic.academy/docs/ugtcuFVdV8jhwJhe8LCTza</link>
@@ -489,7 +531,7 @@
       <description>Ein Plugin zur Darstellung der Griffkombinationen für Gitarren.</description>
       <pubDate>Mon, 12 Oct 2026 14:08:03 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
-      <itunes:keywords>Grifftabelle, navigator, Gitarre, Powerchord, Akkord, Comping</itunes:keywords>
+      <itunes:keywords>Grifftabelle, navigator, Gitarre, Powerchord, Akkord, Comping, HTML-Plugin</itunes:keywords>
       <itunes:author>Raphael Mayrhofer</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
@@ -503,7 +545,7 @@
       <description>Ein Plugin zur Darstellung der Griffkombinationen für Holzblasinstrumente.</description>
       <pubDate>Mon, 12 Oct 2026 14:07:26 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
-      <itunes:keywords>Grifftabelle, navigator, Holzbläser, Flöte, Klarinette, Fagott, Saxophon, Querflöte, Blockflöte</itunes:keywords>
+      <itunes:keywords>Grifftabelle, navigator, Holzbläser, Flöte, Klarinette, Fagott, Saxophon, Querflöte, Blockflöte, HTML-Plugin</itunes:keywords>
       <itunes:author>Raphael Mayrhofer</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
@@ -559,7 +601,7 @@
       <description>Ein Tool um einfache Rhythmen mit Bausteinen nachzubauen und abzuspielen.</description>
       <pubDate>Tue, 06 Oct 2026 07:17:00 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
-      <itunes:keywords>Rhythmus, Rhythmen, Takt, Tonlänge, Tondauer, Grundschule, Unterstufe, Bausteine, klick, tool, takt-klick-tool, Pizza, Grundwissen</itunes:keywords>
+      <itunes:keywords>Rhythmus, Rhythmen, Takt, Tonlänge, Tondauer, Grundschule, Unterstufe, Bausteine, klick, tool, takt-klick-tool, Pizza, Grundwissen, HTML-Plugin</itunes:keywords>
       <itunes:author>Raphael Mayrhofer</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
@@ -1007,7 +1049,7 @@
       <description>Ein Plugin zur Darstellung der Ventil- und Zugkombinationen für Blechblas-Instrumente.</description>
       <pubDate>Fri, 21 Aug 2026 09:30:59 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
-      <itunes:keywords>Grifftabelle, Zugtabelle, Blechbläser, Tuba, Trompete, Kornett, Horn, Flügelhorn, Bariton, Tenorhorn, Euphonium, Posaune, navigator</itunes:keywords>
+      <itunes:keywords>Grifftabelle, Zugtabelle, Blechbläser, Tuba, Trompete, Kornett, Horn, Flügelhorn, Bariton, Tenorhorn, Euphonium, Posaune, navigator, HTML-Plugin</itunes:keywords>
       <itunes:author>Raphael Mayrhofer</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
@@ -1021,7 +1063,7 @@
       <description>Ein Tool zur Darstellung einfacher Melodien mit Solfège-Händen, -Silben, - Zahlen, Tonnamen und Boomwhaker-Farben.</description>
       <pubDate>Thu, 20 Aug 2026 09:14:41 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
-      <itunes:keywords>solfege, solmisation, solmisationssilben, re, mi, fa, sol, la, ti, boomwhaker, Tonname, Zahlen, Gehörbildung</itunes:keywords>
+      <itunes:keywords>solmisation, solmisationssilben, re, mi, fa, sol, la, ti, boomwhaker, Tonname, Zahlen, Gehörbildung, HTML-Plugin</itunes:keywords>
       <itunes:author>Raphael Mayrhofer</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
@@ -2230,7 +2272,7 @@ Dieser Kurs bringt dir eine Methode bei, deine Schupra-Skills mit gezielten Übu
       <pubDate>Fri, 24 Apr 2026 14:03:01 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
       <itunes:keywords>Hilfe, zum, Embedded, HTML, Plugin, Embedded-HTML-Plugin, Eingebettetes-HTML-Plugin</itunes:keywords>
-      <itunes:author>Ulrich Kaiser</itunes:author>
+      <itunes:author>Ulrich Kaiser, Raphael Mayrhofer</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
       <sdx:licenseVersion>4.0</sdx:licenseVersion>
@@ -3669,7 +3711,7 @@ Ein Projekt des Landesvereins für Heimatpflege in Kooperation mit der OMA.</des
       <description>A modular seminar on Democratic Music Education and Participation by TEAM</description>
       <pubDate>Tue, 10 Feb 2026 09:32:43 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
-      <itunes:keywords>democracy, participation, seminar, music, education, TEAM, Demokratiebildung, Demokratie, partizipation</itunes:keywords>
+      <itunes:keywords>democracy, participation, seminar, music, education, TEAM, Demokratiebildung, Demokratie, partizipation, feedback, musikpädagogik, musikunterricht, reflexion</itunes:keywords>
       <itunes:author>Philip Stade</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
@@ -4998,14 +5040,14 @@ Darüber hinaus werden Anregungen für Fortbildner:innen gegeben, die die Fortbi
       <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
     </item>
     <item>
-      <title>Kollektion: Weihnachtslieder für Blechbläserensemble</title>
+      <title>Kollektion: Weihnachtslieder für Bläserensemble</title>
       <link>https://openmusic.academy/docs/JuyW6GJ1FWpv832Au4B4Lv</link>
       <guid>JuyW6GJ1FWpv832Au4B4Lv</guid>
-      <description>Diese Kollektion aus Weihnachtsliedern für Blechbläserensemble ist eine Auswahl aus dem OpenBook: Weihnachtslieder für gleiche und gemischte Stimmen. 15 Weihnachtslieder und eine Zugabe in 41 Chorsätzen für variable Besetzungen von Ulrich Kaiser</description>
+      <description>Diese Kollektion aus Weihnachtsliedern für Bläserensemble ist eine Auswahl aus dem OpenBook: Weihnachtslieder für gleiche und gemischte Stimmen. 15 Weihnachtslieder und eine Zugabe in 41 Chorsätzen für variable Besetzungen von Ulrich Kaiser</description>
       <pubDate>Wed, 15 Oct 2025 17:32:19 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
       <itunes:keywords>wob, Ulrich, Kaiser, Weihnachtslieder, für, Blechbläserensemble, Karlsfeld, 2025, wobbe, C-Stimmen, B-Stimmen, und, Alle, Jahre, wieder, Am, Weihnachtsbaume,, die, Lichter, brennen, Der, Christbaum, ist, der, schönste, Baum, Es, ein, Ros, entsprungen, kommt, Schiff, geladen, Kling,, Glöckchen,, Kommet,, ihr, Hirten, Leise, rieselt, Schnee, Vom, Himmel, hoch,, da, komm, ich, her, O, du, fröhliche,, selige, Tannenbaum, Stille, heilige, Nacht, Süßer, Glocken, nie, klingen, Tochter, Zion,, freue, dich, Zugabe, Fein, sein,, beinander, bleibn, Kollektion, Weihnachten, Bläsersätze, Advent, Christmas, Carols, Weihnachtsmusik, Music, Festliche, Musik, Holiday, Ensemble, Quartet, Bläserquartett, Arrangements, Noten, Sheet, Musiknoten, Parts, Stimmen, Scores, Free, Creative, Commons, GEMA-frei, Deutsche, Schüler, Students, Education, Posaunenchor, Brassband, Tetra, Brass, Bläserensemble, Blechbläser, Download, Partitur, Gratis, Bläser, PDF, WeihnachtsliederfürBlechbläser</itunes:keywords>
-      <itunes:author>Ulrich Kaiser, Shinta Walker, Jakob Grimm</itunes:author>
+      <itunes:author>Ulrich Kaiser, Shinta Walker, Jakob Grimm, Christian Traute</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
       <sdx:licenseVersion>4.0</sdx:licenseVersion>
@@ -19734,7 +19776,7 @@ Auch geeignet für Musikunterricht an Schulen.</description>
       <pubDate>Thu, 16 Apr 2020 08:36:32 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
       <itunes:keywords>Musikhochschule, Analyse, Schubert, Franz, Winterreise, Der, Wegweiser, Satztechnik, Bedeutung, und, die, phrygische, Wendung, chromatischer, Lamentobass, chromatisierter, Mediantik, sequenziert</itunes:keywords>
-      <itunes:author>Ulrich Kaiser, Ilka Mestemacher, Theresa U, Fuchs-Stefan, Mani Vieregg</itunes:author>
+      <itunes:author>Ulrich Kaiser, Ilka Mestemacher, Theresa U, Fuchs-Stefan, Mani Vieregg, Verena Wied</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
       <sdx:licenseVersion>4.0</sdx:licenseVersion>

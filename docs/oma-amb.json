@@ -10320,6 +10320,10 @@
       {
         "type": "Person",
         "name": "Mani Vieregg"
+      },
+      {
+        "type": "Person",
+        "name": "Verena Wied"
       }
     ],
     "description": "Artikel über die Satztechnik in Schuberts \"Wegweiser\" und Interpretation",
@@ -98220,7 +98224,7 @@
       }
     ],
     "id": "https://openmusic.academy/docs/JuyW6GJ1FWpv832Au4B4Lv",
-    "name": "Kollektion: Weihnachtslieder für Blechbläserensemble",
+    "name": "Kollektion: Weihnachtslieder für Bläserensemble",
     "creator": [
       {
         "type": "Person",
@@ -98239,9 +98243,13 @@
       {
         "type": "Person",
         "name": "Jakob Grimm"
+      },
+      {
+        "type": "Person",
+        "name": "Christian Traute"
       }
     ],
-    "description": "Diese Kollektion aus Weihnachtsliedern für Blechbläserensemble ist eine Auswahl aus dem OpenBook: Weihnachtslieder für gleiche und gemischte Stimmen. 15 Weihnachtslieder und eine Zugabe in 41 Chorsätzen für variable Besetzungen von Ulrich Kaiser",
+    "description": "Diese Kollektion aus Weihnachtsliedern für Bläserensemble ist eine Auswahl aus dem OpenBook: Weihnachtslieder für gleiche und gemischte Stimmen. 15 Weihnachtslieder und eine Zugabe in 41 Chorsätzen für variable Besetzungen von Ulrich Kaiser",
     "keywords": [
       "wob",
       "Ulrich",
@@ -105433,7 +105441,11 @@
       "TEAM",
       "Demokratiebildung",
       "Demokratie",
-      "partizipation"
+      "partizipation",
+      "feedback",
+      "musikpädagogik",
+      "musikunterricht",
+      "reflexion"
     ],
     "license": {
       "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
@@ -113262,6 +113274,10 @@
       {
         "type": "Person",
         "name": "Ulrich Kaiser"
+      },
+      {
+        "type": "Person",
+        "name": "Raphael Mayrhofer"
       }
     ],
     "description": "Hilfe zum Embedded-HTML-Plugin der Open Music Academy.",
@@ -118975,7 +118991,6 @@
     ],
     "description": "Ein Tool zur Darstellung einfacher Melodien mit Solfège-Händen, -Silben, - Zahlen, Tonnamen und Boomwhaker-Farben.",
     "keywords": [
-      "solfege",
       "solmisation",
       "solmisationssilben",
       "re",
@@ -118987,7 +119002,8 @@
       "boomwhaker",
       "Tonname",
       "Zahlen",
-      "Gehörbildung"
+      "Gehörbildung",
+      "HTML-Plugin"
     ],
     "license": {
       "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
@@ -119060,7 +119076,8 @@
       "Tenorhorn",
       "Euphonium",
       "Posaune",
-      "navigator"
+      "navigator",
+      "HTML-Plugin"
     ],
     "license": {
       "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
@@ -121504,7 +121521,8 @@
       "tool",
       "takt-klick-tool",
       "Pizza",
-      "Grundwissen"
+      "Grundwissen",
+      "HTML-Plugin"
     ],
     "license": {
       "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
@@ -121869,7 +121887,8 @@
       "Fagott",
       "Saxophon",
       "Querflöte",
-      "Blockflöte"
+      "Blockflöte",
+      "HTML-Plugin"
     ],
     "license": {
       "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
@@ -121935,7 +121954,8 @@
       "Gitarre",
       "Powerchord",
       "Akkord",
-      "Comping"
+      "Comping",
+      "HTML-Plugin"
     ],
     "license": {
       "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
@@ -124461,6 +124481,204 @@
     },
     "dateCreated": "2026-11-18T22:22:27.234Z",
     "datePublished": "2026-11-18T22:22:27.234Z",
+    "inLanguage": [
+      "de"
+    ],
+    "image": "https://openmusic.academy/images/oma-amb-hero-logo.png",
+    "about": [
+      {
+        "id": "https://w3id.org/kim/hochschulfaechersystematik/n78"
+      }
+    ]
+  },
+  {
+    "@context": [
+      "https://w3id.org/kim/amb/context.jsonld",
+      {
+        "@language": "de"
+      }
+    ],
+    "type": [
+      "LearningResource",
+      "WebContent",
+      "Article"
+    ],
+    "isAccessibleForFree": true,
+    "learningResourceType": [
+      {
+        "id": "https://w3id.org/kim/hcrt/web_page",
+        "prefLabel": {
+          "de": "Webseite",
+          "en": "Web page"
+        }
+      }
+    ],
+    "publisher": [
+      {
+        "type": "Organization",
+        "name": "Open Music Academy"
+      }
+    ],
+    "id": "https://openmusic.academy/docs/8muswaSr37EhKzZYp1vSVZ",
+    "name": "Interaktiver Quintenzirkel / Quintenturm",
+    "creator": [
+      {
+        "type": "Person",
+        "name": "Raphael Mayrhofer"
+      }
+    ],
+    "contributor": [
+      {
+        "type": "Person",
+        "name": "Raphael Mayrhofer"
+      }
+    ],
+    "description": "Ein Tool für einen hörbaren und damit leichter verständlichen Quintenzirkel bzw. Quintenturm",
+    "keywords": [
+      "Quintenzirkel",
+      "Akkordfolge",
+      "Harmonik",
+      "Harmonien",
+      "Akkord",
+      "Begleitung",
+      "Chorprogression",
+      "Quintenturm",
+      "HTML-Plugin"
+    ],
+    "license": {
+      "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
+    },
+    "dateCreated": "2026-11-24T09:39:06.648Z",
+    "datePublished": "2026-11-24T09:39:06.648Z",
+    "inLanguage": [
+      "de"
+    ],
+    "image": "https://openmusic.academy/images/oma-amb-hero-logo.png",
+    "about": [
+      {
+        "id": "https://w3id.org/kim/hochschulfaechersystematik/n78"
+      }
+    ]
+  },
+  {
+    "@context": [
+      "https://w3id.org/kim/amb/context.jsonld",
+      {
+        "@language": "de"
+      }
+    ],
+    "type": [
+      "LearningResource",
+      "WebContent",
+      "Article"
+    ],
+    "isAccessibleForFree": true,
+    "learningResourceType": [
+      {
+        "id": "https://w3id.org/kim/hcrt/web_page",
+        "prefLabel": {
+          "de": "Webseite",
+          "en": "Web page"
+        }
+      }
+    ],
+    "publisher": [
+      {
+        "type": "Organization",
+        "name": "Open Music Academy"
+      }
+    ],
+    "id": "https://openmusic.academy/docs/Aeq8zYj1cX7cMod66gem3m",
+    "name": "Tonhöhe Tool",
+    "creator": [
+      {
+        "type": "Person",
+        "name": "Raphael Mayrhofer"
+      }
+    ],
+    "contributor": [
+      {
+        "type": "Person",
+        "name": "Raphael Mayrhofer"
+      }
+    ],
+    "description": "Ein Tool um Notenlesen, Klaviaturlesen, Intervalle lesen und hören zu üben.",
+    "keywords": [
+      "Tonhöhe",
+      "Notenlesen",
+      "Klaviatur",
+      "Intervalle",
+      "hören",
+      "Gehörbildung",
+      "Musiktheorie",
+      "HTML-Plugin"
+    ],
+    "license": {
+      "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
+    },
+    "dateCreated": "2026-11-25T09:45:19.663Z",
+    "datePublished": "2026-11-25T09:45:19.663Z",
+    "inLanguage": [
+      "de"
+    ],
+    "image": "https://openmusic.academy/images/oma-amb-hero-logo.png",
+    "about": [
+      {
+        "id": "https://w3id.org/kim/hochschulfaechersystematik/n78"
+      }
+    ]
+  },
+  {
+    "@context": [
+      "https://w3id.org/kim/amb/context.jsonld",
+      {
+        "@language": "de"
+      }
+    ],
+    "type": [
+      "LearningResource",
+      "WebContent",
+      "Article"
+    ],
+    "isAccessibleForFree": true,
+    "learningResourceType": [
+      {
+        "id": "https://w3id.org/kim/hcrt/web_page",
+        "prefLabel": {
+          "de": "Webseite",
+          "en": "Web page"
+        }
+      }
+    ],
+    "publisher": [
+      {
+        "type": "Organization",
+        "name": "Open Music Academy"
+      }
+    ],
+    "id": "https://openmusic.academy/docs/qgXM898QYGfQ81FVXQpNGX",
+    "name": "Werke zur Analyse für den Präsenzunterricht",
+    "creator": [
+      {
+        "type": "Person",
+        "name": "Ulrich Kaiser"
+      }
+    ],
+    "contributor": [
+      {
+        "type": "Person",
+        "name": "Ulrich Kaiser"
+      }
+    ],
+    "description": "Werke zur Analyse zum Thema Klassik für das Proseminar Form und Formenlehre von Prof. Dr. Ulrich Kaiser. ",
+    "keywords": [
+      "ukpsform"
+    ],
+    "license": {
+      "id": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
+    },
+    "dateCreated": "2026-11-25T22:13:15.432Z",
+    "datePublished": "2026-11-25T22:13:15.432Z",
     "inLanguage": [
       "de"
     ],
