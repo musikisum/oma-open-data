@@ -5,7 +5,35 @@
     <link>https://openmusic.academy</link>
     <description>RSS Feed generiert aus AMB Metadaten</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:42:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:45:59 GMT</lastBuildDate>
+    <item>
+      <title>Anonymer Generalbasstraktat (um 1800)</title>
+      <link>https://openmusic.academy/docs/P4MztbutZRDgqFKi7xBGdv</link>
+      <guid>P4MztbutZRDgqFKi7xBGdv</guid>
+      <description>Generalbasstraktat (Faksimile) eines unbekannten Schreibers (um 1800?) aus den Beständen der Hochschule für Musik und Theater München.</description>
+      <pubDate>Fri, 04 Dec 2026 20:43:30 GMT</pubDate>
+      <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
+      <itunes:keywords>Generalbasstraktat, HMTM, Bibliothek, anonymer, um1800</itunes:keywords>
+      <itunes:author>Ulrich Kaiser</itunes:author>
+      <sdx:subject>420</sdx:subject>
+      <sdx:licenseName>CC BY-SA</sdx:licenseName>
+      <sdx:licenseVersion>4.0</sdx:licenseVersion>
+      <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
+    </item>
+    <item>
+      <title>Kollektion: Eingebettetes HTML</title>
+      <link>https://openmusic.academy/docs/K9aHjgagkovNNbdrnYJMKZ</link>
+      <guid>K9aHjgagkovNNbdrnYJMKZ</guid>
+      <description>In dieser Kollektion findest du Dokumente, in denen das Plugin "Eingebettetes HTML" verwendet wird</description>
+      <pubDate>Tue, 01 Dec 2026 11:23:48 GMT</pubDate>
+      <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
+      <itunes:keywords>Kollektion, Eingebettetes-HTML-Plugin, HTML-Plugin, Embedded-HTML-Plugin, HTML</itunes:keywords>
+      <itunes:author>Raphael Mayrhofer</itunes:author>
+      <sdx:subject>420</sdx:subject>
+      <sdx:licenseName>CC BY-SA</sdx:licenseName>
+      <sdx:licenseVersion>4.0</sdx:licenseVersion>
+      <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
+    </item>
     <item>
       <title>Werke zur Analyse für den Präsenzunterricht</title>
       <link>https://openmusic.academy/docs/qgXM898QYGfQ81FVXQpNGX</link>
@@ -861,7 +889,7 @@
       <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
     </item>
     <item>
-      <title>Musik der Romantik | Materialien für den Präsenzunterricht</title>
+      <title>Musik der Romantik | Noten für den Präsenzunterricht</title>
       <link>https://openmusic.academy/docs/atB55q3bZcAG7RB1KWBgMq</link>
       <guid>atB55q3bZcAG7RB1KWBgMq</guid>
       <description>Dieses Dokument enthält Noten und Materialien für den Präsenzunterricht und ist Teil des Hauptseminars ›Musik der Romantik‹ von Ulrich Kaiser an der Hochschule für Musik und Theater München.</description>
@@ -4753,7 +4781,7 @@ Darüber hinaus werden Anregungen für Fortbildner:innen gegeben, die die Fortbi
       <pubDate>Fri, 14 Nov 2025 20:43:40 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
       <itunes:keywords>wob, kgk, Kling,, Glöckchen,, kling, Chor, Ulrich, Kaiser, Weihnachtslieder, für, gleiche, und, gemischte, Stimmen, Weihnachten, Advent</itunes:keywords>
-      <itunes:author>Ulrich Kaiser</itunes:author>
+      <itunes:author>Ulrich Kaiser, Martin</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
       <sdx:licenseVersion>4.0</sdx:licenseVersion>
@@ -6170,7 +6198,7 @@ This collection offers basic knowledge, targeted exercises for warm up, techniqu
       <pubDate>Tue, 01 Jul 2025 11:35:35 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
       <itunes:keywords>OMAs, Nachrichtenbrief, Newsletter, Neuigkeiten, Community, über, about</itunes:keywords>
-      <itunes:author>Ilka Mestemacher, Ulrich Kaiser, Shinta Walker</itunes:author>
+      <itunes:author>Ilka Mestemacher, Ulrich Kaiser, Shinta Walker, Benedikt Wagner</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
       <sdx:licenseVersion>4.0</sdx:licenseVersion>
@@ -6631,8 +6659,8 @@ This collection offers basic knowledge, targeted exercises for warm up, techniqu
       <description>In diesem Tutorial geht es um eine kleine Genauigkeit, die einen großen Unterschied macht. Du solltest unbedingt weiterlesen, wenn du noch nie über die Bezeichnung C-Dur-Dreiklang nachgedacht hast...</description>
       <pubDate>Thu, 17 Apr 2025 18:55:51 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
-      <itunes:keywords>Frage, Akkord, oder, Dreiklang, Unterscheidung, Unterschied, Musikwissenschaft</itunes:keywords>
-      <itunes:author>Ulrich Kaiser, Ilka Mestemacher</itunes:author>
+      <itunes:keywords>Frage, Akkord, oder, Dreiklang, Unterscheidung, Unterschied, Musikwissenschaft, Quartsextakkord, Märchen, Lüge</itunes:keywords>
+      <itunes:author>Ulrich Kaiser, Ilka Mestemacher, Benedikt Wagner</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
       <sdx:licenseVersion>4.0</sdx:licenseVersion>
@@ -12459,7 +12487,7 @@ Variation 1 – Hoquetus</description>
       <sdx:learnResourceType>Anleitung</sdx:learnResourceType>
     </item>
     <item>
-      <title>Stilübung: Lied mit Klavierbegleitung</title>
+      <title>Lied mit Klavierbegleitung (Stilübung zum ersten Formteil)</title>
       <link>https://openmusic.academy/docs/uaQmdyNJtsWipXZ4jczCKh</link>
       <guid>uaQmdyNJtsWipXZ4jczCKh</guid>
       <description>Lerne anhand von Vorgaben berühmter Liederkomponisten wie Franz Schubert oder Robert Schumann, eine Stilübung im romantischen Stil auszuarbeiten.</description>
@@ -18301,7 +18329,7 @@ Dieses praktische Musizieren lässt sich vor allem als Unterrichtseinheit in der
       <pubDate>Tue, 19 Jan 2021 21:25:47 GMT</pubDate>
       <media:content url="https://openmusic.academy/images/oma-amb-hero-logo.png" medium="image" />
       <itunes:keywords>Musikhochschule, Gehörbildung, Rhythmusdiktat, Hördiktat, leicht, für, Einsteiger, Anfänger, Beginner, Rhythmusdiktate</itunes:keywords>
-      <itunes:author>Fuchs-Stefan, Ilka Mestemacher, Theresa U, Shinta Walker, Ulrich Kaiser, Mimado11, Ko.Rupprecht</itunes:author>
+      <itunes:author>Fuchs-Stefan, Ilka Mestemacher, Theresa U, Shinta Walker, Ulrich Kaiser, Mimado11, Ko.Rupprecht, NILAY_13</itunes:author>
       <sdx:subject>420</sdx:subject>
       <sdx:licenseName>CC BY-SA</sdx:licenseName>
       <sdx:licenseVersion>4.0</sdx:licenseVersion>
